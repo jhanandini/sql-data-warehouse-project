@@ -8,8 +8,6 @@ The project follows the Medallion Architecture, with Bronze, Silver and Gold lay
 
 ![Data architecture](docs/data_architecture.png)
 
-The editable diagram is available in [`docs/Data_Architecture.drawio`](docs/Data_Architecture.drawio).
-
 | Layer | Purpose | Object type | Load |
 |---|---|---|---|
 | **Bronze** | Stores raw data as it arrives from the CSV files | Tables | Batch, full load (truncate and insert) |
