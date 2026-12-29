@@ -1,4 +1,4 @@
-# SQL Data Warehouse and Analytics Project
+# SQL Data Warehouse Project
 
 Built a data warehouse in SQL Server that brings together sales data from two source systems, a CRM and an ERP, and prepares it for reporting and analysis.
 
