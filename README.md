@@ -47,6 +47,20 @@ sql-data-warehouse-project/
 └── README.md
 ```
 
+## Data Quality Checks (Gold Layer)
+
+After building the Gold layer views, validation queries were run to verify key uniqueness and referential integrity across the star schema.
+
+### 1. Customer Key Uniqueness (`gold.dim_customers`)
+Checks for duplicate surrogate keys in the customer dimension. Returning 0 rows confirms every `customer_key` is unique.
+
+![Customer Key Uniqueness Check](docs/customer_key_uniqueness.png)
+
+### 2. Fact-to-Dimension Integrity (`gold.fact_sales`)
+Verifies that every sales record in `gold.fact_sales` links to a valid record in `gold.dim_customers` and `gold.dim_products`. Returning 0 rows confirms there are no orphaned keys.
+
+![Fact Sales Referential Integrity Check](docs/fact_sales_integrity.png)
+
 ## About Me
 
 I am Nandini Jha, an aspiring Data Engineer.
